@@ -1,4 +1,3 @@
-**Home**
 ## **Welcome to the KIDS repository!**
 
 **WHAT IS OUR WEBISTE?**
