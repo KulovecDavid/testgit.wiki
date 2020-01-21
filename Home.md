@@ -1,7 +1,7 @@
 **Home**
-Welcome to the KIDS repository!
+## **Welcome to the KIDS repository!**
 
-WHAT IS OUR WEBISTE?
+**WHAT IS OUR WEBISTE?**
 Our website is a site where you can upload your pictures/photos and can edit them. When you are happy with the uploaded version you can continue and buy the product and we hand deliver the selected photos on your door step.
 
 **GET STARTED**
