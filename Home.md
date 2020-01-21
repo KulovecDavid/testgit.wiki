@@ -1,5 +1,4 @@
 **Home**
-David Kulovec edited this page on 21 January 2020 · 14 revisions
 Welcome to the KIDS repository!
 
 WHAT IS OUR WEBISTE?
